@@ -74,6 +74,40 @@ This skill is grounded in:
 5. The [HydroFrame](https://hydroframe.org) project for the surrounding data
    and analysis ecosystem.
 
+## Acknowledgments
+
+**Gold-standard references for ParFlow** (use these to cross-check anything in this skill):
+- ParFlow Users Manual: https://parflow.readthedocs.io/
+- parflow/parflow repository and wiki: https://github.com/parflow/parflow and https://github.com/parflow/parflow/wiki
+- Project website: https://parflow.org
+- Foundational papers: Ashby and Falgout 1996, Jones and Woodward 2001, Kollet and Maxwell 2006, Maxwell 2013
+- HydroFrame data and analysis ecosystem: https://hydroframe.org
+
+This skill exists only because of the work of other people, and any value it
+has is borrowed from theirs.
+
+- The **ParFlow developer community** —
+  Maxwell, Kollet, Condon, Smith, Woodward, Falgout, Ferguson, Engdahl,
+  Hokkanen, and many more — for building
+  [parflow/parflow](https://github.com/parflow/parflow), writing the
+  [ParFlow Users Manual](https://parflow.readthedocs.io/), and curating the
+  [ParFlow wiki](https://github.com/parflow/parflow/wiki).
+- The authors of the foundational ParFlow papers —
+  **Ashby and Falgout (1996)**, **Jones and Woodward (2001)**,
+  **Kollet and Maxwell (2006, 2008)**, **Maxwell and Miller (2005)**, and
+  **Maxwell (2013)** — whose work this skill references when explaining the
+  Richards-equation solver, overland flow coupling, and the
+  Newton-Krylov method.
+- The **[HydroFrame](https://hydroframe.org)** project for the surrounding
+  data, tools, and analysis workflows that make ParFlow usable end-to-end.
+- **Zesen Huang** for [laps-skill](https://github.com/huangzesen/laps-skill),
+  the progressive-disclosure layout this repo borrows.
+- Sibling skills `noahmp-skill`, `summa-skill`, and `vic-skill` for shared
+  structure and cross-references across hydrologic models.
+
+Any errors, oversimplifications, or out-of-date claims in this skill are the
+skill author's responsibility, not the upstream community's.
+
 ## Install
 
 This skill follows the same layout as
